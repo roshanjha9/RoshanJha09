@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Don't worry about being successful, but work toward being significant and the success will naturally follow. — Oprah Winfrey
+Change yourself - you are in control. — Mahatma Gandhi
 <!--END_SECTION:daily_log-->
 
 ---
