@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Change yourself - you are in control. — Mahatma Gandhi
+You are the only problem you will ever have and you are the only solution. — Bob Proctor
 <!--END_SECTION:daily_log-->
 
 ---
