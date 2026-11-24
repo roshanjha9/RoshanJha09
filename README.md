@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-You are the only problem you will ever have and you are the only solution. — Bob Proctor
+Life belongs to the living, and he who lives must be prepared for changes. — Johann Wolfgang von Goethe
 <!--END_SECTION:daily_log-->
 
 ---
