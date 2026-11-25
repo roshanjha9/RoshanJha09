@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Life belongs to the living, and he who lives must be prepared for changes. — Johann Wolfgang von Goethe
+Success is the sum of small efforts, repeated day in and day out. — Robert Collier
 <!--END_SECTION:daily_log-->
 
 ---
