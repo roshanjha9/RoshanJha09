@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Success is the sum of small efforts, repeated day in and day out. — Robert Collier
+Truth is the offspring of silence and meditation. — Isaac Newton
 <!--END_SECTION:daily_log-->
 
 ---
