@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Truth is the offspring of silence and meditation. — Isaac Newton
+Look to the beauty of this day, miracles are all around you. — Mary Engelbreit
 <!--END_SECTION:daily_log-->
 
 ---
