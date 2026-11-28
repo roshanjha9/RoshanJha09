@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Look to the beauty of this day, miracles are all around you. — Mary Engelbreit
+You have the ability, now apply yourself. — Benjamin Mays
 <!--END_SECTION:daily_log-->
 
 ---
