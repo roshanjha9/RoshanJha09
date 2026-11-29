@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-You have the ability, now apply yourself. — Benjamin Mays
+To become what you are not, behave as you do not. — T.S. Eliot
 <!--END_SECTION:daily_log-->
 
 ---
