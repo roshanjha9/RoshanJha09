@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-To become what you are not, behave as you do not. — T.S. Eliot
+No great mind has ever existed without a touch of madness. — Aristotle
 <!--END_SECTION:daily_log-->
 
 ---
