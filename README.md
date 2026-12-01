@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-No great mind has ever existed without a touch of madness. — Aristotle
+The roots of education are bitter, but the fruit is sweet. — Aristotle
 <!--END_SECTION:daily_log-->
 
 ---
