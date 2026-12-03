@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-The roots of education are bitter, but the fruit is sweet. — Aristotle
+If a thing is worth doing, it is worth doing badly. — Gilbert Chesterton
 <!--END_SECTION:daily_log-->
 
 ---
