@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-If a thing is worth doing, it is worth doing badly. — Gilbert Chesterton
+The universe doesn't allow perfection. — Stephen Hawking
 <!--END_SECTION:daily_log-->
 
 ---
