@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-The universe doesn't allow perfection. — Stephen Hawking
+The decisions of our past are the architects of our present. — Dan Brown
 <!--END_SECTION:daily_log-->
 
 ---
