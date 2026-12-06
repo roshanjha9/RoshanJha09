@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-The decisions of our past are the architects of our present. — Dan Brown
+One loyal friend is worth ten thousand relatives. — Euripides
 <!--END_SECTION:daily_log-->
 
 ---
