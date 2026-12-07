@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-One loyal friend is worth ten thousand relatives. — Euripides
+A dead thing can go with the stream, but only a living thing can go against it. — Gilbert Chesterton
 <!--END_SECTION:daily_log-->
 
 ---
