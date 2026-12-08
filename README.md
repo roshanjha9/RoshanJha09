@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-A dead thing can go with the stream, but only a living thing can go against it. — Gilbert Chesterton
+Enthusiasm is a vital element toward the individual success of every man or woman. — Conrad Hilton
 <!--END_SECTION:daily_log-->
 
 ---
