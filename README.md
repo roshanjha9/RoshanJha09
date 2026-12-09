@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Enthusiasm is a vital element toward the individual success of every man or woman. — Conrad Hilton
+
 <!--END_SECTION:daily_log-->
 
 ---
