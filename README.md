@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Everything you can imagine is real. — Pablo Picasso
+Greatness comes from living with purpose and passion. — Ralph Marston
 <!--END_SECTION:daily_log-->
 
 ---
