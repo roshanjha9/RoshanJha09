@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Greatness comes from living with purpose and passion. — Ralph Marston
+The way to move out of judgement is to move into gratitude. — Neale Donald Walsch
 <!--END_SECTION:daily_log-->
 
 ---
