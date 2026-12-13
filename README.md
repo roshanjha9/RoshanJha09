@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-The way to move out of judgement is to move into gratitude. — Neale Donald Walsch
+Be kind whenever possible. It is always possible. — Dalai Lama
 <!--END_SECTION:daily_log-->
 
 ---
