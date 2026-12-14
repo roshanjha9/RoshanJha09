@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Be kind whenever possible. It is always possible. — Dalai Lama
+Focus on the moment, not the monsters that may or may not be up ahead. — Ryan Holiday
 <!--END_SECTION:daily_log-->
 
 ---
