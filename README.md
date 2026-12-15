@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Focus on the moment, not the monsters that may or may not be up ahead. — Ryan Holiday
+Man should fear never beginning to live. — Marcus Aurelius
 <!--END_SECTION:daily_log-->
 
 ---
