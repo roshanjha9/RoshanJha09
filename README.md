@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Man should fear never beginning to live. — Marcus Aurelius
+We must cultivate our garden. — Voltaire
 <!--END_SECTION:daily_log-->
 
 ---
