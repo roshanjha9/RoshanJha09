@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-We must cultivate our garden. — Voltaire
+Challenge yourself to find the good and beautiful thing inside of everyone. — Mark Manson
 <!--END_SECTION:daily_log-->
 
 ---
