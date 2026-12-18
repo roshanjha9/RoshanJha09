@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Challenge yourself to find the good and beautiful thing inside of everyone. — Mark Manson
+A crisis is an opportunity riding the dangerous wind. — Chinese Proverb
 <!--END_SECTION:daily_log-->
 
 ---
