@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-A crisis is an opportunity riding the dangerous wind. — Chinese Proverb
+It takes a very long time to become young. — Pablo Picasso
 <!--END_SECTION:daily_log-->
 
 ---
