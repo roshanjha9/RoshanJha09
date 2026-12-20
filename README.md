@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-It takes a very long time to become young. — Pablo Picasso
+No idea, no matter how good, will work if it doesn't get used. — Peter A. Cohen
 <!--END_SECTION:daily_log-->
 
 ---
