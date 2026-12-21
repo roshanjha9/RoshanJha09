@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-No idea, no matter how good, will work if it doesn't get used. — Peter A. Cohen
+Life is like playing the violin in public and learning the instrument as one goes on. — Samuel Butler
 <!--END_SECTION:daily_log-->
 
 ---
