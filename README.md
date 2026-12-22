@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Life is like playing the violin in public and learning the instrument as one goes on. — Samuel Butler
+Character is the result of two things: mental attitude and the way we spend our time. — Elbert Hubbard
 <!--END_SECTION:daily_log-->
 
 ---
