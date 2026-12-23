@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Character is the result of two things: mental attitude and the way we spend our time. — Elbert Hubbard
+Conscience is a dog that does not stop us from passing but that we cannot prevent from barking. — Nicolas Chamfort
 <!--END_SECTION:daily_log-->
 
 ---
