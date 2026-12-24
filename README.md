@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Conscience is a dog that does not stop us from passing but that we cannot prevent from barking. — Nicolas Chamfort
+The whole world is a series of miracles, but we're so used to them we call them ordinary things. — Hans Christian Andersen
 <!--END_SECTION:daily_log-->
 
 ---
