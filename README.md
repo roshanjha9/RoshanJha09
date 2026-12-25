@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-The whole world is a series of miracles, but we're so used to them we call them ordinary things. — Hans Christian Andersen
+Don't be afraid that you do not know something. Be afraid of not learning about it. — Zen Proverb
 <!--END_SECTION:daily_log-->
 
 ---
