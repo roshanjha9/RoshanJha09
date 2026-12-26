@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Don't be afraid that you do not know something. Be afraid of not learning about it. — Zen Proverb
+People learn from their failures. Seldom do they learn anything from success. — Ryan Holiday
 <!--END_SECTION:daily_log-->
 
 ---
