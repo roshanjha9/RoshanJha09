@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-People learn from their failures. Seldom do they learn anything from success. — Ryan Holiday
+You can't climb the ladder of success with your hands in your pockets. — Arnold Schwarzenegger
 <!--END_SECTION:daily_log-->
 
 ---
