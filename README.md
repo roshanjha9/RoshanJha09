@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-You can't climb the ladder of success with your hands in your pockets. — Arnold Schwarzenegger
+If you are patient in one moment of anger, you will escape a hundred days of sorrow. — Chinese Proverb
 <!--END_SECTION:daily_log-->
 
 ---
