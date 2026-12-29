@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-If you are patient in one moment of anger, you will escape a hundred days of sorrow. — Chinese Proverb
+By changing nothing, nothing changes. — Celestine Chua
 <!--END_SECTION:daily_log-->
 
 ---
