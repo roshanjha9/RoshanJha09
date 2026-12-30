@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-By changing nothing, nothing changes. — Celestine Chua
+Every strike brings me closer to the next home run. — Babe Ruth
 <!--END_SECTION:daily_log-->
 
 ---
