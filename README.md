@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Every strike brings me closer to the next home run. — Babe Ruth
+Sometimes you will never know the value of something, until it becomes a memory. — Dr. Seuss
 <!--END_SECTION:daily_log-->
 
 ---
