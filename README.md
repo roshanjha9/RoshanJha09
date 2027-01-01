@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Sometimes you will never know the value of something, until it becomes a memory. — Dr. Seuss
+Today will never happen again. Don't waste it with a false start or no start at all. — Og Mandino
 <!--END_SECTION:daily_log-->
 
 ---
