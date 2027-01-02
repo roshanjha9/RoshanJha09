@@ -10,7 +10,7 @@
 ## 🧠 Daily Motivation
 
 <!--START_SECTION:daily_log-->
-Today will never happen again. Don't waste it with a false start or no start at all. — Og Mandino
+If you want the best the world has to offer, offer the world your best. — Neale Donald Walsch
 <!--END_SECTION:daily_log-->
 
 ---
